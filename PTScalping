@@ -646,19 +646,19 @@ O_SXMSGC     = 'Short TP3'
 O_SXMSGX     = 'Short Exit'
 
 // ——————————— <input>          |           |                               |                        Line length guide |
-i_lxLvlTP1   = input.float      (0.2,         'Level TP1'                     , group = G_RISK,
+i_lxLvlTP1   = input.float      (0.3,         'Level TP1'                     , group = G_RISK,
      tooltip =                   T_LVL)
 i_lxQtyTP1   = input.float      (80.0,        'Qty   TP1'                     , group = G_RISK,
      tooltip =                   T_QTY)
-i_lxLvlTP2   = input.float      (0.5,       'Level TP2'                     , group = G_RISK,
+i_lxLvlTP2   = input.float      (0.6,       'Level TP2'                     , group = G_RISK,
      tooltip =                   T_LVL)
 i_lxQtyTP2   = input.float      (10.0,        'Qty   TP2'                     , group = G_RISK,
      tooltip =                   T_QTY)
-i_lxLvlTP3   = input.float      (7.0,         'Level TP3'                     , group = G_RISK,
+i_lxLvlTP3   = input.float      (0.9,         'Level TP3'                     , group = G_RISK,
      tooltip =                   T_LVL)
 i_lxQtyTP3   = input.float      (2,        'Qty   TP3'                     , group = G_RISK,
      tooltip =                   T_QTY)
-i_lxLvlSL    = input.float      (0.5,       'Stop Loss'                     , group = G_RISK,
+i_lxLvlSL    = input.float      (0.3,       'Stop Loss'                     , group = G_RISK,
      tooltip =                   T_LVL)
 i_sxLvlTP1   = i_lxLvlTP1
 i_sxQtyTP1   = i_lxQtyTP1
